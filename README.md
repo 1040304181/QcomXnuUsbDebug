@@ -1,5 +1,9 @@
 # QcomXnuUsbDebug
 
+> **DBY-W09 · DWC3 CDC-ACM 调试串口**　[设备仓库](https://gitee.com/uni-xnu-dby-w09/UniXNU-dby_w09) · [仓库导航](https://gitee.com/uni-xnu-dby-w09/UniXNU-dby_w09/blob/main/docs/REPOSITORIES.md) · [构建指南](https://gitee.com/uni-xnu-dby-w09/UniXNU-dby_w09/blob/main/repro/README.md)
+>
+> 常规构建使用 `62b2888`。USB2 主机实验需要额外的覆盖目录，见[实验说明](https://gitee.com/uni-xnu-dby-w09/UniXNU-dby_w09/blob/main/experiments/README.md)。
+
 QcomXnuUsbDebug 为高通 ARM64 平台的 XNU 提供 USB 日志、Mac 双向控制、正常重启请求和按需截图。日志通过 DWC3 CDC ACM 传给主机，启动 Android 或挂载根文件系统之前也可使用，无需 ADB。
 
 当前后端使用固件已准备好的 SM8550 USB 状态，内核补丁对应 Darwin22 / XNU 8796.141.3。适配其他 SoC 时需要核对寄存器布局与板级交接；更换 XNU 版本则需要单独维护补丁。该独立模块尚待完整内核链接和实机验收，活动设备仍使用原实现。
